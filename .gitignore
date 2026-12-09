@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Entornos virtuales ---
+venv/
+.venv/
+env/
+
+# --- Variables de entorno / credenciales ---
+.env
+.env.*
+
+# --- macOS ---
+.DS_Store
+
+# --- Editores ---
+.vscode/
+.idea/
+*.swp
+
+# --- Claude Code (config local) ---
+.claude/settings.local.json
+
+# --- Logs ---
+*.log
